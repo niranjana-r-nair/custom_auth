@@ -1,0 +1,6 @@
+.venv/
+venv/
+custom_auth/.env
+__pycache__/
+*.pyc
+custom_auth/db.sqlite3
